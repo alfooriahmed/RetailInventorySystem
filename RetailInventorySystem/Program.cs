@@ -35,8 +35,30 @@ namespace RetailInventorySystem
 
                 Console.Write("Enter your choice: ");
                 choice = Convert.ToInt32(Console.ReadLine());
+                switch (choice)
+                {
+                    case 1:
+                        Console.WriteLine("===== PRODUCT LIST =====");
 
-                Console.WriteLine("You selected option: " + choice);
+                        for (int i = 0; i < productIds.Count; i++)
+                        {
+                            Console.WriteLine("Product ID: " + productIds[i]);
+                            Console.WriteLine("Product Name: " + productNames[i]);
+                            Console.WriteLine("Stock: " + productStock[i]);
+                            Console.WriteLine("------------------------");
+                        }
+
+                        break;
+
+                    case 5:
+                        Console.WriteLine("Exiting the system...");
+                        break;
+
+                    default:
+                        Console.WriteLine("Invalid choice! Please try again.");
+                        break;
+                }
+
                 Console.WriteLine();
             }
 
