@@ -93,6 +93,36 @@ namespace RetailInventorySystem
                         break;
 
 
+                    case 4:
+                        Console.Write("Enter Product ID: ");
+                        int sellId = Convert.ToInt32(Console.ReadLine());
+
+                        int sellIndex = productIds.IndexOf(sellId);
+
+                        if (sellIndex != -1)
+                        {
+                            Console.Write("Enter quantity to sell: ");
+                            int sellQuantity = Convert.ToInt32(Console.ReadLine());
+
+                            if (sellQuantity <= productStock[sellIndex])
+                            {
+                                productStock[sellIndex] = productStock[sellIndex] - sellQuantity;
+
+                                Console.WriteLine("Sale successful!");
+                                Console.WriteLine("Remaining Stock: " + productStock[sellIndex]);
+                            }
+                            else
+                            {
+                                Console.WriteLine("Not enough stock available!");
+                            }
+                        }
+                        else
+                        {
+                            Console.WriteLine("Product not found!");
+                        }
+
+                        break;
+
                     case 5:
                         Console.WriteLine("Exiting the system...");
                         break;
