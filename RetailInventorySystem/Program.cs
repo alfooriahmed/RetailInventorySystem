@@ -50,6 +50,25 @@ namespace RetailInventorySystem
 
                         break;
 
+
+                    case 2:
+                        Console.Write("Enter Product ID: ");
+                        int newId = Convert.ToInt32(Console.ReadLine());
+
+                        Console.Write("Enter Product Name: ");
+                        string newName = Console.ReadLine();
+
+                        Console.Write("Enter Initial Stock: ");
+                        int newStock = Convert.ToInt32(Console.ReadLine());
+
+                        productIds.Add(newId);
+                        productNames.Add(newName);
+                        productStock.Add(newStock);
+
+                        Console.WriteLine("Product added successfully!");
+
+                        break;
+
                     case 5:
                         Console.WriteLine("Exiting the system...");
                         break;
