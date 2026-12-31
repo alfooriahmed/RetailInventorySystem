@@ -69,6 +69,30 @@ namespace RetailInventorySystem
 
                         break;
 
+                    case 3:
+                        Console.Write("Enter Product ID: ");
+                        int searchId = Convert.ToInt32(Console.ReadLine());
+
+                        int index = productIds.IndexOf(searchId);
+
+                        if (index != -1)
+                        {
+                            Console.Write("Enter quantity to add: ");
+                            int quantity = Convert.ToInt32(Console.ReadLine());
+
+                            productStock[index] = productStock[index] + quantity;
+
+                            Console.WriteLine("Stock updated successfully!");
+                            Console.WriteLine("New Stock: " + productStock[index]);
+                        }
+                        else
+                        {
+                            Console.WriteLine("Product not found!");
+                        }
+
+                        break;
+
+
                     case 5:
                         Console.WriteLine("Exiting the system...");
                         break;
