@@ -41,6 +41,8 @@ namespace RetailInventorySystem
             }
 
             Console.WriteLine("Thank you for using the system!");
+
+            // Testing my first Git commit
         }
     }
 }
